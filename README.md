@@ -103,6 +103,7 @@ Toolkit for testing/debugging HTTP(S) and restAPI (RESTful)
 * [__Resterm__](https://github.com/unkn0wn-root/resterm) - Terminal API client for HTTP, GraphQL, gRPC, WebSocket and SSE, built on plain `.http` files, with workflows, mocks, a CLI runner for CI, and request profiling with P95/P99 latency, written in Go (`golang`)
 * [__Webhook Debugger, Logger & API Mocking Suite__](https://apify.com/ar27111994/webhook-debugger-logger) – Enterprise-grade tool for testing, debugging, and logging incoming webhooks in real-time, written in Node.js.
 * [__Yaak__](https://yaak.app/) – API client for modern developers, Call REST, GraphQL, SSE, and gRPC APIs from a simple and intuitive app.
+* [__12happy__](https://github.com/12happyhq/12happy-cli) – CLI that checks a URL from New York, Amsterdam and Tel Aviv at once and prints the HTTP status, response time and SSL days left per location, with `--json` output and CI exit codes; uses 12happy's free hosted check API, written in `JavaScript`
 * https://github.com/marmelab/awesome-rest
 * https://github.com/stepci/awesome-api-clients
 * https://github.com/mrmykey/awesome-http-clients
