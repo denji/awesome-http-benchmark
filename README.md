@@ -129,6 +129,7 @@ Scenarios written as code or configuration.
 - [molotov](https://github.com/tarekziade/molotov) - A simple `Python` 3.7+ tool to write load tests.
 - [NBomber](https://github.com/PragmaticFlow/NBomber) - Modern and flexible load testing framework for Pull and Push scenarios, designed to test any system regardless a protocol (HTTP/WebSockets/AMQP etc) or a semantic model (Pull/Push). `F#`
 - [salvo](https://github.com/tarekziade/salvo) - A simple HTTP(S) load testing tool like [boom](https://github.com/tarekziade/boom), but based on [molotov](https://github.com/loads/molotov). `Python`
+- [taurus](https://github.com/Blazemeter/taurus) - Automation-friendly framework for continuous load testing wrapping JMeter, Gatling, Locust and k6, with YAML/JSON definitions. `Python`
 - [tsung](http://tsung.erlang-projects.org/) - Simulate stress users in order to test the scalability and performance of IP based client/server applications `HTTP`, `WebDAV`, `SOAP`, `PostgreSQL`, `MySQL`, `LDAP` and `Jabber`/`XMPP` servers. `Erlang`
 - [yandex-tank](https://github.com/yandex/yandex-tank) - Load and performance benchmark tool built around the [phantom](https://github.com/yandex-load/phantom) generator. `Python` `C++`
 
