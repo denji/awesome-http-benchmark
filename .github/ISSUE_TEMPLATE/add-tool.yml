@@ -1,0 +1,51 @@
+name: Suggest a tool
+description: Propose a benchmarking, load testing or debugging tool
+title: "Add: <tool name>"
+labels: [new-tool]
+body:
+  - type: input
+    id: url
+    attributes:
+      label: Repository or product URL
+    validations:
+      required: true
+  - type: dropdown
+    id: section
+    attributes:
+      label: Section
+      options:
+        - HTTP load generators
+        - Load testing frameworks
+        - Protocol and system benchmarks
+        - Traffic capture and replay
+        - Network fault and latency simulation
+        - DoS simulation
+        - HTTP and API clients
+        - API testing and mocking
+        - Debugging and analysis
+        - Hosted services
+    validations:
+      required: true
+  - type: input
+    id: description
+    attributes:
+      label: One-sentence description
+      description: Factual, under 200 characters.
+    validations:
+      required: true
+  - type: input
+    id: affiliation
+    attributes:
+      label: Your relation to the tool
+      placeholder: author / vendor / user
+    validations:
+      required: true
+  - type: checkboxes
+    id: scope
+    attributes:
+      label: Scope
+      options:
+        - label: I read the contribution guidelines.
+          required: true
+        - label: This is not an MCP server, AI agent wrapper or website/security scanner.
+          required: true
