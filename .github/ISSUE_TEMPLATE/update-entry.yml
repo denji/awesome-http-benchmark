@@ -1,0 +1,17 @@
+name: Fix or remove an entry
+description: Dead link, rename, archived project or wrong description
+title: "Fix: <tool name>"
+labels: [maintenance]
+body:
+  - type: input
+    id: tool
+    attributes:
+      label: Tool name
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong, and evidence
+    validations:
+      required: true

@@ -1,0 +1,5 @@
+{
+  "retryOn429": true,
+  "aliveStatusCodes": [200, 206],
+  "ignorePatterns": [{ "pattern": "sourceforge.net" }]
+}
